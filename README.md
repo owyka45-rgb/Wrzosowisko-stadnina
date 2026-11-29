@@ -81,16 +81,13 @@ Podczas testów poprawiono układ nagłówka, menu, kart koni oraz sekcji kontak
 - [28.XI.2026] - Utworzyłam i sprawdziłam strony : `informacje.html`, `logowanie.html` oraz `wylogowanie.html`.
 - [28.XI.2026] - Uporządkowałam dokumentację projektu w plikach `README.md` i `AI_LOG.md`.
 - [28.XI.2026] - Doprecyzowałam opis wykorzystania narzędzia ChatGPT oraz uporządkowałam historię jego wykorzystania.
-- [28.11.2026] Zaplanowałam strukturę pozostałych podstron projektu, w tym stron logowania, wylogowania i panelu administracyjnego.
+- [29.XI.2026] Przygotowałam strukturę HTML panelu administracyjnego oraz podstron dotyczących ogłoszeń, użytkowników, profilu i statystyk.
 
 ### Do wykonania:
 - dodanie pliku PDF ze specyfikacją projektu,
-- utworzenie panelu administracyjnego,
-- utworzenie stron ogłoszeń i edycji ogłoszeń,
-- utworzenie stron użytkowników i edycji użytkowników,
-- utworzenie profilu zalogowanego użytkownika,
-- utworzenie strony statystyk serwisu,
-- utworzenie formularza kontaktowego,
-- dodanie walidacji formularza w JavaScript,
+- przygotowanie stylów CSS dla panelu administracyjnego,
+- dopasowanie wyglądu podstron administracyjnych do reszty projektu,
+- dodanie walidacji formularzy w JavaScript,
 - dodanie interaktywnego elementu poza formularzem,
+- przygotowanie formularza kontaktowego,
 - wykonanie końcowych testów projektu.

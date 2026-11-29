@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edycja ogłoszenia | Wrzosowisko</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Edycja ogłoszenia :</h1>
+        <p>Panel administracyjny Wrzosowiska</p>
+
+        <nav aria-label="Nawigacja panelu">
+            <a href="panel.html">Panel</a>
+            <a href="ogloszenia.html">Ogłoszenia</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="panel-form">
+            <h2>Edytuj ogłoszenie :</h2>
+
+            <form id="formularz-ogloszenia">
+
+                <div class="pole-formularza">
+                    <label for="tytul-ogloszenia">Tytuł ogłoszenia</label>
+                    <input
+                        type="text"
+                        id="tytul-ogloszenia"
+                        name="tytul"
+                        value="Dzień otwarty w stadninie"
+                        required
+                    >
+                </div>
+
+                <div class="pole-formularza">
+                    <label for="data-ogloszenia">Data</label>
+                    <input
+                        type="date"
+                        id="data-ogloszenia"
+                        name="data"
+                        required
+                    >
+                </div>
+
+                <div class="pole-formularza">
+                    <label for="tresc-ogloszenia">Treść ogłoszenia</label>
+                    <textarea
+                        id="tresc-ogloszenia"
+                        name="tresc"
+                        rows="7"
+                        required
+                    >Zapraszamy na dzień otwarty dla nowych uczestników.</textarea>
+                </div>
+
+                <p id="komunikat-ogloszenia" class="komunikat" aria-live="polite"></p>
+
+                <div class="przyciski-panelu">
+                    <button type="submit">Zapisz zmiany</button>
+                    <a class="przycisk" href="ogloszenia.html">Anuluj</a>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Wrzosowisko — Panel administracyjny</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

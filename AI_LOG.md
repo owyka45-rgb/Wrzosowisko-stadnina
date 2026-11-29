@@ -123,7 +123,23 @@ Wrzosowisko — szkółka jeździecka i stadnina koni
 - Co zmieniłam i dlaczego:
   - uporządkowałam dokumentację zgodnie z aktualnym stanem projektu,
   - rozdzieliłam elementy już wykonane od tych, które pozostały do wykonania,
-  - dostosowałam proponowane rozwiązania do aktualnego wyglądu i struktury projektu,. 
+  - dostosowałam proponowane rozwiązania do aktualnego wyglądu i struktury projektu. 
+
+### 29.XI.2026 — przygotowanie struktury HTML panelu administracyjnego
+- Narzędzie: ChatGPT
+- Czego dotyczyło:
+  - planowanie struktury panelu administracyjnego,
+  - przygotowanie widoku głównego panelu,
+  - przygotowanie widoków ogłoszeń i edycji ogłoszenia,
+  - przygotowanie widoków użytkowników i edycji użytkownika,
+  - przygotowanie widoku profilu użytkownika,
+  - przygotowanie widoku statystyk serwisu.
+- Co zaproponowało AI:
+  - propozycje podziału części panelu administracyjnego na podstrony,
+  - propozycje rozmieszczenia informacji, tabel, formularzy i odnośników.
+- Co zmieniłam i dlaczego:
+  - przejrzałam przygotowane struktury i dostosowałam je do wymagań projektu ( i swojej wizji),
+  - pozostawiłam przygotowanie stylów CSS i JavaScript na kolejny etap ,
   
 ## Aktualny etap pracy
 AI wykorzystałam jako narzędzie pomocnicze. Proponowane rozwiązania i fragmenty kodu były sprawdzane podczas pracy nad projektem, a następnie dostosowywane do przyjętej koncepcji strony.

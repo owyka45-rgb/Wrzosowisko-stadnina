@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mój profil | Wrzosowisko</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Mój profil</h1>
+        <p>Panel użytkownika Wrzosowiska</p>
+
+        <nav aria-label="Nawigacja panelu">
+            <a href="panel.html">Panel</a>
+            <a href="../index.html">Strona główna</a>
+            <a href="../wylogowanie.html">Wyloguj</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="panel-form">
+            <h2>Edytuj profil</h2>
+
+            <form id="formularz-profilu">
+
+                <div class="pole-formularza">
+                    <label for="profil-imie">Imię</label>
+                    <input
+                        type="text"
+                        id="profil-imie"
+                        name="imie"
+                        value="Anna"
+                        required
+                    >
+                </div>
+
+                <div class="pole-formularza">
+                    <label for="profil-nazwisko">Nazwisko</label>
+                    <input
+                        type="text"
+                        id="profil-nazwisko"
+                        name="nazwisko"
+                        value="Kowalska"
+                        required
+                    >
+                </div>
+
+                <div class="pole-formularza">
+                    <label for="profil-email">Adres e-mail</label>
+                    <input
+                        type="email"
+                        id="profil-email"
+                        name="email"
+                        value="anna.kowalska@example.com"
+                        required
+                    >
+                </div>
+
+                <div class="pole-formularza">
+                    <label for="profil-telefon">Telefon</label>
+                    <input
+                        type="tel"
+                        id="profil-telefon"
+                        name="telefon"
+                        value="500 000 000"
+                    >
+                </div>
+
+                <div class="pole-formularza">
+                    <label for="profil-zdjecie">Zdjęcie profilowe</label>
+                    <input
+                        type="file"
+                        id="profil-zdjecie"
+                        name="zdjecie"
+                        accept="image/*"
+                    >
+                </div>
+
+                <div class="pole-formularza">
+                    <label for="profil-opis">Krótki opis</label>
+                    <textarea
+                        id="profil-opis"
+                        name="opis"
+                        rows="6"
+                    >Miłośniczka koni i jazdy konnej.</textarea>
+                </div>
+
+                <p id="komunikat-profilu" class="komunikat" aria-live="polite"></p>
+
+                <button type="submit">Zapisz profil</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Wrzosowisko — Panel administracyjny</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>
