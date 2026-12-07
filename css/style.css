@@ -263,6 +263,14 @@ nav {
     margin-top: 25px;
 }
 
+@media (min-width: 768px) {
+    nav {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
 nav details {
     position: relative;
     width: 190px;
