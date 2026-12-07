@@ -82,11 +82,10 @@ Podczas testów poprawiono układ nagłówka, menu, kart koni oraz sekcji kontak
 - [28.XI.2026] - Uporządkowałam dokumentację projektu w plikach `README.md` i `AI_LOG.md`.
 - [28.XI.2026] - Doprecyzowałam opis wykorzystania narzędzia ChatGPT oraz uporządkowałam historię jego wykorzystania.
 - [29.XI.2026] Przygotowałam strukturę HTML panelu administracyjnego oraz podstron dotyczących ogłoszeń, użytkowników, profilu i statystyk.
+- [07.XII.2026] Przygotowałam style CSS panelu administracyjnego, dopasowałam jego kolorystykę i uporządkowałam zmienne CSS.
 
 ### Do wykonania:
 - dodanie pliku PDF ze specyfikacją projektu,
-- przygotowanie stylów CSS dla panelu administracyjnego,
-- dopasowanie wyglądu podstron administracyjnych do reszty projektu,
 - dodanie walidacji formularzy w JavaScript,
 - dodanie interaktywnego elementu poza formularzem,
 - przygotowanie formularza kontaktowego,

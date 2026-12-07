@@ -141,6 +141,21 @@ Wrzosowisko — szkółka jeździecka i stadnina koni
   - przejrzałam przygotowane struktury i dostosowałam je do wymagań projektu ( i swojej wizji),
   - pozostawiłam przygotowanie stylów CSS i JavaScript na kolejny etap ,
   
+### 07.XII.2026 — przygotowanie struktury HTML panelu administracyjnego
+- Narzędzie: ChatGPT
+- Czego dotyczyło: 
+  - przygotowania stylów CSS dla podstron panelu administracyjnego,
+  - dopasowania wyglądu panelu do kolorystyki strony Wrzosowisko,
+  - uporządkowania zmiennych CSS.
+- Co zaproponowało AI:
+  - Przykładowe reguły CSS dla nawigacji, paneli, kafelków, formularzy i statystyk <- aby były zgodne z wymaganiami Projektu> ,
+  - propozycje kolorystyki oraz wykorzystania zmiennych w `:root`.
+- Co zmieniłam i dlaczego:
+  - samodzielnie dostosowałam style do przygotowanych wcześniej stron HTML,
+  - zmieniłam odcienie tłów` i przycisków, aby uzyskać bardziej stonowaną kolorystykę,
+  - uporządkowałam kolory w zmiennych `:root`, aby łatwiej zarządzać wyglądem wszystkich podstron,
+  - sprawdziłam wygląd podstron i dopasowałam go do własnej wizji`projektu.
+
 ## Aktualny etap pracy
 AI wykorzystałam jako narzędzie pomocnicze. Proponowane rozwiązania i fragmenty kodu były sprawdzane podczas pracy nad projektem, a następnie dostosowywane do przyjętej koncepcji strony.
 Decyzje dotyczące wyglądu, zawartości i kolejności wykonywania poszczególnych elementów projektu podejmowałam samodzielnie.
